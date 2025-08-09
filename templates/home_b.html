@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Version B</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="version-b">
+    <h1>Hello {{ username }}, this is Version B</h1>
+    <button onclick="trackClick()">Click Me (B)</button>
+
+    <script>
+    function trackClick() {
+        fetch("/track_click", { method: "POST" });
+        alert("Click recorded for Version B!");
+    }
+    </script>
+</body>
+</html>
